@@ -1,0 +1,6 @@
+{
+  "original_sha256": "2e8131d56e43dd46ff1246417a3dbb3caeea6fd6bbefaeadddc5b6a0fddd4a63",
+  "packaged_sha256": "07f260632d82721db7055b0bba5f06848def7c8a0f590f26bd0bc0237b8f5114",
+  "transformation": "Selected protocol labels and 7 numeric features only; local path column removed",
+  "rows": 1368
+}

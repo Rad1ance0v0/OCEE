@@ -1,0 +1,28 @@
+{
+  "derived_files": [
+    {
+      "file": "artifacts/predictions/paderborn_neural.csv",
+      "sha256": "1fc793d0c99290332fd15085ff6f2cc2be830011120ad5e1be93d9d1733cc32c"
+    },
+    {
+      "file": "artifacts/predictions/paderborn_evidence.csv",
+      "sha256": "7bbab31ab633cf3149f1763cfb2e8627fbae9e8d58da25cedb9247fe2c097cf7"
+    },
+    {
+      "file": "artifacts/predictions/paderborn_nested.csv",
+      "sha256": "1922e5fe0f913127cb267a82f4dc0ea3c7db1c9ef91a981d548cfd181c4985a7"
+    },
+    {
+      "file": "artifacts/predictions/paderborn_metadata.csv",
+      "sha256": "8ff72e6d2ab92891142cd139f927d33ca4fea3ec93553ad26938d142a35ecb6b"
+    },
+    {
+      "file": "artifacts/predictions/hust.csv",
+      "sha256": "9272d444b5531d644be055ebd38a1815ed0567a2c82a2aa5500fce0a5878e16a"
+    },
+    {
+      "file": "artifacts/predictions/cwru.csv",
+      "sha256": "b8981580feb3c24d9a99caa5467ec86173843a50c6de5b37af699ce67ef3bc66"
+    }
+  ]
+}

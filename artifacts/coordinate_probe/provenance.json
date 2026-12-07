@@ -1,0 +1,22 @@
+{
+  "experiment": "P0 to P1 coordinate control, Section 3.4",
+  "recordings": 680,
+  "descriptor_rows": 2040,
+  "feature_columns": [
+    "ir_harmonic_db_med",
+    "or_harmonic_db_med",
+    "ir_periodicity_med",
+    "or_periodicity_med",
+    "ir_sideband_db_med",
+    "ir_harmonic_db_iqr",
+    "or_harmonic_db_iqr"
+  ],
+  "source_feature_file": "real17_all_conditions_physics_modes.csv",
+  "source_feature_sha256": "9874c0f45a64e396070a83d5ad8e3f38d84147d988a3a6dd5e182021c09c331d",
+  "feature_selection": "Keep P0 and P1 rows, identifiers, and the seven classifier input columns. Original decimal strings retained.",
+  "split_source": "Held-bearing IDs from runs 005 through 104, verified against the source per-run result table.",
+  "files": {
+    "features.csv": "90be81658cdd874ca701381f1f715984a5f8ef8b08e3b8a63580dafa1acff847",
+    "splits.csv": "0eea0680704e6e3f73146623fb4a2ff3b53236547f4ae0ea7c76e9e2a5f622e7"
+  }
+}

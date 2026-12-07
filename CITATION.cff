@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying OCEE paper."
+title: "Order-Canonicalized Envelope Evidence for Kinematics-Assisted Bearing Diagnosis under Entity and Condition Shifts"
+type: software
+authors:
+  - family-names: Zhang
+    given-names: Haocheng
+  - family-names: Wang
+    given-names: Jiashu
+  - family-names: Li
+    given-names: Zhen
+abstract: "Order-canonicalized envelope evidence for kinematics-assisted bearing fault diagnosis under changes in bearing identity and operating condition."
